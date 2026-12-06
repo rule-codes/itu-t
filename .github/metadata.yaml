@@ -1,0 +1,6 @@
+# .github/metadata.yaml
+description: "Shared namespace for ITU-T Recommendations."
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: standards
