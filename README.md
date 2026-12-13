@@ -6,7 +6,7 @@ Class: standard.
 
 ## Products
 
-- `ITU-T` (library)
+- `ITU T` (library)
 
 ## Platforms
 
